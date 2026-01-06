@@ -1,0 +1,18 @@
+[project]
+name = "agentcourt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "faiss-cpu",
+    "langchain-community",
+    "langchain-core",
+    "langchain-openai",
+    "langchain-text-splitters",
+    "openai",
+    "python-docx",
+    "python-dotenv",
+    "requests",
+    "tenacity>=9.1.2",
+]
